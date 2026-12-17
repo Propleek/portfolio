@@ -2,7 +2,7 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
 You can find the website at this location : https://propleek.github.io/portfolio/
-
+..
 ## Development server
 
 To start a local development server, run:
